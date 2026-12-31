@@ -1,0 +1,6 @@
+__pycache__/
+*.class
+*.pcap
+logs.tsv
+pm
+storage
